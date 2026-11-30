@@ -17,7 +17,7 @@ public:
     
     double getBill(vector<int> product, vector<int> amount) {
         customer_num++;
-        double bill = 0;
+        double bill = 0.0;
         
         for(int i=0;i<product.size();i++){
             int prod_id = product[i];
