@@ -7,7 +7,7 @@ public:
                 paragraph[i] = ' ';
             }
             else {
-                paragraph[i] = tolower(paragraph[i]);;;
+                paragraph[i] = tolower(paragraph[i]);
             }
         }
 
