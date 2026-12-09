@@ -9,13 +9,14 @@ public:
             int h = min(height[i],height[j]);
             int w = j-i;
             int area = h*w;
+            maxWater = max(maxWater,area);
 
             if(height[i] > height[j]){
                 j--;
             }else{
                 i++;
             }
-            maxWater = max(maxWater,area);
+            
         }
         return maxWater;
     }
